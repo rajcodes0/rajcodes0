@@ -67,12 +67,6 @@ I'm a **BCA student** (graduating Aug 2026) who genuinely enjoys building things
 
 ### GitHub Stats
 
-<div align="center">
-
-![Raj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajcodes0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajcodes0&layout=compact&theme=tokyonight&hide_border=true)
-
 </div>
 
 ---
