@@ -2,7 +2,7 @@
 
 # Hey, I'm Raj 👋
 
-### Full-Stack Web Developer · BCA Student · Based in India 🇮🇳
+### Full-Stack Web Developer · Based in India 🇮🇳
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-acc.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-btw)
